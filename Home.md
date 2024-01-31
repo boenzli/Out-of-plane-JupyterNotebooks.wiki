@@ -10,7 +10,7 @@ You can find the notebooks here:
 * [A-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/A%E2%80%90mechanism)
 * [C-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/C%E2%80%90Mechanism)
 * [E-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/E%E2%80%90Mechanism)
-* F-Mechanism
+* [F-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/F%E2%80%90Mechanism)
 * G-Mechanism
 
 ## General Modeling Assumptions
