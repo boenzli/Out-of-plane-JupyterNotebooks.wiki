@@ -2,7 +2,7 @@
 The E-mechanism is nearly identical to the A-mechanism. The difference is that the fracture lines are now at the exterior edges of the windows, instead of at the exterior wall edges. As a result, much of the text below is the same as the A-mechanism. The E-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
 
 ![E-Mechanism schematic 1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_A_1.PNG)
-![E-Mechanism schematic 2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_E_1.PNG)
+![E-Mechanism schematic 2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_E_1.png)
 
 The wall is loaded by two vertical forces applied at the top. The first force **P** corresponds to the load takedown of any walls above the wall in question, or just another element that does not create horizontal friction. The second force **S** is the load coming from a slab that is supported by the wall. The difference between the **P** and **S** forces is that **S** is responsible for the floor-to-wall friction **F** helping to restrain the wall. **F** is therefore calculated as the product of the friction coefficent (between the wall and the slab) and the normal force **S**. Estimations for the coefficient can be found in "Characterization of mortar-timber and timber-timber cyclic friction in timber floor connections of masonry buildings" (Almeida 2020). 
 
