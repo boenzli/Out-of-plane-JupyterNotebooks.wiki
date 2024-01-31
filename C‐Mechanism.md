@@ -43,7 +43,7 @@ The following properties can then be derived:
 * The gravity load
 * The centre of gravity for each axis, depending on whether a window is present or not. 
 
-## Kinematic Expressions
+## Equilibrium Formulation
 An analysis was conducted considering rotation about both the x-axis and y-axis. While the rigid blocks are likely to be slightly irregular, the shapes are generalized as triangles for simplicity, using the centres of gravity to maintain the characteristics of the actual shapes. A computation of the static equilibrium gives the following equations for the lateral force that would be necessary to overturn the section:
 
 $Q_x = \frac{F_f H + P_1(\frac{t_1}{2}-\Delta) + P_2(\frac{t_2}{2}-\Delta) + G_1(y_{cen,1}-\frac{\Delta}{H}z_{cen,1}) + G_2(y_{cen,2}-\frac{\Delta}{H}z_{cen,2})}{0.5(z_{cen,1}+z_{cen,2})}$
