@@ -1,1 +1,6 @@
-asdfasdf
+## Description
+
+## User Inputs
+
+## Equilibrium Formulation
+ 
