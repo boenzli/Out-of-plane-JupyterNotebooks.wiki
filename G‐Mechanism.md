@@ -9,6 +9,8 @@ The triangular G-mechanism is illustrated in the following figures. It is a wall
 
 The blocks each experience the typical slab and axial loads: $S_1$ and $S_2$ and $P_1$ and $P_2$, respectively. This axial load will impart frictional forces, $F_1$ and $F_2$, that also act on each. Finally, the self-weight of each block, $G_1$ and $G_2$, acts at each centre of gravity.
 
+This variation is included for visualization but the analysis will now continue with the trapezoidal geometry.
+
 ### Trapezoidal
 The trapezoidal G-mechanism is illustrated in the following figures. It is a wall falling out of plane in three blocks about three rotational axes: two diagonal axes and a base horizontal axis of the centre block. The two sides mainly differ in the loads applied to the top of the wall. Since the slab supported by the east wall has a bigger span, the load is higher. The cracks are assumed to pass diagonally through the windows, connecting the upper corner of the facade to the element limiting the fracture (i.e. the floor). 
 
@@ -21,8 +23,8 @@ The blocks each experience the typical slab and axial loads: $S_1$, $S_2$, and $
 The necessary inputs of the notebook consist of the following parameters:
 
 Wall and window geometry:
-* $y_w_{top}$ - Height of free space above window [m]
-* $y_w_{bottom}$ - Height of free space below window [m]
+* $y_{w,top}$ - Height of free space above window [m]
+* $y_{w,bottom}$ - Height of free space below window [m]
 * $d_w$ - Horizontal distance between windows [m]
 * $h_w$ - Height of the window, y-direction [m]
 * $w_w$ - Width of the window, x-direction [m]
