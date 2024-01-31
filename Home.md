@@ -11,7 +11,7 @@ You can find the notebooks here:
 * [C-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/C%E2%80%90Mechanism)
 * [E-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/E%E2%80%90Mechanism)
 * [F-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/F%E2%80%90Mechanism)
-* G-Mechanism
+* [G-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/G%E2%80%90Mechanism)
 
 ## General Modeling Assumptions
 The case of a wall turning over can be as simple as it sounds, or its complexity can increase with the consideration of various details and parameters. Thus, the following assumptions are taken to make the analysis as exact as possible while avoiding unnecessary complications:
