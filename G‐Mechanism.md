@@ -45,7 +45,7 @@ The following properties can then be derived:
 * The gross volume of the wall
 * The net volume of the wall
 * The gravity load
-* The centre of gravity for each axis, depending on whether a window is present or not. 
+* The centre of gravity for each block 
 
 ## Equilibrium Formulation
 Since multiple axes of rotation are involved in this mechanism, an energy-based approach is taken. The equilibrium is formulated by taking the deformed state and adding an incremental deformation. The energy of each force/load is then calculated, and the sum of the external energy is set equal to the sum of the internal work. 
