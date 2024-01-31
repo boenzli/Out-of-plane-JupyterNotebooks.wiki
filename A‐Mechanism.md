@@ -1,14 +1,12 @@
 ## Description
 The A-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
 
-*insert images*
+![A-Mechanism schematic 1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_A_1.PNG)
+![A-Mechanism schematic 2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_A_2.PNG)
 
 The wall is loaded by two vertical forces applied at the top. The first force **P** corresponds to the load takedown of any walls above the wall in question, or just another element that does not create horizontal friction. The second force **S** is the load coming from a slab that is supported by the wall. The difference between the **P** and **S** forces is that **S** is responsible for the floor-to-wall friction **F** helping to restrain the wall. **F** is therefore calculated as the product of the friction coefficent (between the wall and the slab) and the normal force **S**. Estimations for the coefficient can be found in "Characterization of mortar-timber and timber-timber cyclic friction in timber floor connections of masonry buildings" (Almeida 2020). 
 
 At the level of the centre of gravity (COG) the vertical force accounting for the self-weight of the wall **G** and the lateral force representing the earthquake **Q** are applied. In the calculations, **Q** is defined as the product of the horizontal multiplier, $\alpha$, and the self-weight of the wall. The seismic multiplier, $\alpha$, indicates how much of the ground acceleration the wall can resist during an earthquake. 
-
-*insert images*
-
 
 ## User Inputs
 The inputs are as follows:
