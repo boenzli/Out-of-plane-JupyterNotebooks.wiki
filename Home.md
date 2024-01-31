@@ -9,7 +9,7 @@ In order to quickly assess the capacity of masonry walls to resist forces perpen
 You can find the notebooks here:
 * [A-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/A%E2%80%90mechanism)
 * [C-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/C%E2%80%90Mechanism)
-* E-Mechanism
+* [E-Mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/wiki/E%E2%80%90Mechanism)
 * F-Mechanism
 * G-Mechanism
 
