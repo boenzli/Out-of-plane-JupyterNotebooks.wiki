@@ -1,7 +1,10 @@
 ## Description
 This mechanism involves the overturning of a building corner around a horizontal hinge, and it is characterized by two diagonal cracks that pass from the tops of two adjacent sides of the structure down to the bottom corner that joins the two sides, as depicted below.
 
-*insert image*
+![Mec_C_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_C_1.png)
+![Mec_C_2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_C_2.png)
+![Mec_C_3](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_C_3.png)
+![Mec_C_4](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/Mec_C_4.png)
 
 The mechanism is particularly applicable to bell towers, as these slender structures typically are more flexible and prone to OOP rotation. Hence, the following description of the C mechanism will be in the context of a bell tower. 
 
