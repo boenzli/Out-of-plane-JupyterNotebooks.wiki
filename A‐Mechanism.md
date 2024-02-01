@@ -1,8 +1,8 @@
 ## Description
 The A-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
 
-![Mec_A_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/037e6fdd-234e-4955-9e86-957b92d10ce9)
-![Mec_A_2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/0f8b629c-0e8c-4533-8607-70eb48065457)
+![Mec_A_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/A_mechanism/Mec_A_1.PNG)
+![Mec_A_2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/A_mechanism/Mec_A_2.PNG)
 
 The wall is loaded by two vertical forces applied at the top. The first force **P** corresponds to the load takedown of any walls above the wall in question, or just another element that does not create horizontal friction. The second force **S** is the load coming from a slab that is supported by the wall. The difference between the **P** and **S** forces is that **S** is responsible for the floor-to-wall friction **F** helping to restrain the wall. **F** is therefore calculated as the product of the friction coefficent (between the wall and the slab) and the normal force **S**. Estimations for the coefficient can be found in "Characterization of mortar-timber and timber-timber cyclic friction in timber floor connections of masonry buildings" (Almeida 2020). 
 
