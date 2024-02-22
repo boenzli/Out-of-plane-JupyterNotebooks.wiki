@@ -1,5 +1,5 @@
 ## Description
-The E-mechanism is nearly identical to the A-mechanism. The difference is that the fracture lines are now at the exterior edges of the windows, instead of at the exterior wall edges. As a result, much of the text below is the same as the A-mechanism. The E-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
+The [E-mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/tree/main/E_mechanism) is nearly identical to the A-mechanism. The difference is that the fracture lines are now at the exterior edges of the windows, instead of at the exterior wall edges. As a result, much of the text below is the same as the A-mechanism. The E-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
 
 ![Mec_A_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/E_mechanism/Mec_A_1.PNG)
 ![Mec_E_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/E_mechanism/Mec_E_1.png)
