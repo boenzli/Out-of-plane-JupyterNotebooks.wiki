@@ -39,7 +39,8 @@ Loads and forces:
 
 ## Equilibrium Formulation
 To develop the pushover curve a moment equilibrium about the bottom and the top axis of rotation is needed. The formulas can be found below:
+
 <img width="355" alt="2024-02-22_11h24_19" src="https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/424c37a5-4e8b-452e-86da-d205e937acb2">
 <img width="389" alt="2024-02-22_11h24_35" src="https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/80adce7c-f137-40c0-9f1a-cc5ecace31d2">
 
-By solving the system of equations for $\alpha$ and $F_1$, the pushover curve can be developed.
+By solving the system of equations for $\alpha$ and $F_1$, the pushover curve can be developed. 
