@@ -18,14 +18,14 @@ Wall geometry:
 * $\delta_{max}$ - The maximum horizontal displacement at the location of the crack [m]
 
 Window geometry:
-* $h_w1$ - The window height of the top row [m]
-* $h_w2$ - The window height of the bottom row [m]
-* $w_w1$ - The width of the windows of the top row [m]
-* $w_w2$ - The width of the windows of the bottom [m]
-* $y_w1$ - The vertical distance between the bottom of the wall and the bottom corner of the top windows [m]
-* $y_w2$ - The vertical distance between the bottom of the wall and the bottom corner of the bottom windows [m]
-* $n_w1$ - The number of windows present in the top row
-* $n_w2$ - The number of windows present in the bottom row
+* $h_{w1}$ - The window height of the top row [m]
+* $h_{w2}$ - The window height of the bottom row [m]
+* $w_{w1}$ - The width of the windows of the top row [m]
+* $w_{w2}$ - The width of the windows of the bottom [m]
+* $y_{w1}$ - The vertical distance between the bottom of the wall and the bottom corner of the top windows [m]
+* $y_{w2}$ - The vertical distance between the bottom of the wall and the bottom corner of the bottom windows [m]
+* $n_{w1}$ - The number of windows present in the top row
+* $n_{w2}$ - The number of windows present in the bottom row
 
 Material properties:
 * $\rho_{masonry}$ - The density of the masonry [N/m$^3$]
@@ -38,6 +38,7 @@ Loads and forces:
 * $S_2$ - Slab load acting on top of the lower block [N]
 
 ## Equilibrium Formulation
-To develop the pushover curve a moment equilibrium about the bottom and the top axis of rotation are needed. The formulas can be found below:
-
- 
+To develop the pushover curve a moment equilibrium about the bottom and the top axis of rotation is needed. The formulas can be found below:
+<img width="355" alt="2024-02-22_11h24_19" src="https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/424c37a5-4e8b-452e-86da-d205e937acb2">
+<img width="389" alt="2024-02-22_11h24_35" src="https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/80adce7c-f137-40c0-9f1a-cc5ecace31d2">
+By solving the system of equations for $\alpha$ and $F_1$, the pushover curve can be developed.
