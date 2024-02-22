@@ -1,5 +1,5 @@
 ## Description
-The A-mechanism consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
+The [A-echanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/tree/main/A_mechanism) consists of a simple wall (with or without openings) turning about its bottom axis. The mechanism is illustrated below.
 
 ![Mec_A_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/A_mechanism/Mec_A_1.PNG)
 ![Mec_A_2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/A_mechanism/Mec_A_2.PNG)
