@@ -1,5 +1,5 @@
 ## Description
-This mechanism involves the overturning of a building corner around a horizontal hinge, and it is characterized by two diagonal cracks that pass from the tops of two adjacent sides of the structure down to the bottom corner that joins the two sides, as depicted below.
+This [mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/tree/main/C_mechanism)involves the overturning of a building corner around a horizontal hinge, and it is characterized by two diagonal cracks that pass from the tops of two adjacent sides of the structure down to the bottom corner that joins the two sides, as depicted below.
 
 ![Mec_C_1](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/C_mechanism/C_Mec_1.png)
 ![Mec_C_2](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/C_mechanism/C_Mec_2.png)
