@@ -52,4 +52,5 @@ The following properties can then be derived:
 ## Equilibrium Formulation
 Since multiple axes of rotation are involved in this mechanism, an energy-based approach is taken. The equilibrium is formulated by taking the deformed state and adding an incremental deformation. The energy of each force/load is then calculated, and the sum of the external energy is set equal to the sum of the internal work. 
 
-![G_eqm](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/blob/main/G_eqm.png)
+<img width="485" alt="G_eqm" src="https://github.com/boenzli/Out-of-plane-JupyterNotebooks/assets/115364874/73c9452b-6de5-4dcd-be42-a8ba2112d607">
+
