@@ -1,5 +1,5 @@
 ## Description
-There are two variations of the G-mechanism described in this chapter: either the fracture line continues to the base of the wall or it is stopped at an element such as a floor. The former mechanism involves the overturning of two triangular blocks, while the latter involves the overturning of a central rectangular block in addition to two triangular blocks. 
+There are two variations of the [G-mechanism](https://github.com/boenzli/Out-of-plane-JupyterNotebooks/tree/main/G_mechanism) described in this chapter: either the fracture line continues to the base of the wall or it is stopped at an element such as a floor. The former mechanism involves the overturning of two triangular blocks, while the latter involves the overturning of a central rectangular block in addition to two triangular blocks. 
 
 ### Triangular
 The triangular G-mechanism is illustrated in the following figures. It is a wall falling out of plane in two blocks about two diagonal axes. The two sides mainly differ in the loads applied to the top of the wall. Since the slab supported by the east wall has a bigger span, the load is higher. The cracks are assumed to pass diagonally through the windows, connecting the upper corner of the facade to the element limiting the fracture (i.e. the floor). 
